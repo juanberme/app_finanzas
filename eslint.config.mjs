@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Código copiado de terceros (Bencho, shadcn): se revisa al copiarlo, no se lintea
+    "src/components/bencho/**",
+    "src/components/ui/**",
   ]),
 ]);
 
