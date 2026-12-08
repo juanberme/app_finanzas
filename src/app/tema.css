@@ -1,0 +1,30 @@
+/* Estilo del lienzo (K-Inicio) encima de los tokens de Arc. :root:root gana a los :root de foundation.css sin depender del orden. */
+:root:root {
+  --background: #FAFAFB;
+  --surface: #FFFFFF;
+  --surface-muted: #EEEEF3;
+  --foreground: #161A3A;
+  --text-secondary: #5B5F7A;
+  --border: #ECECF2;
+  --border-subtle: #EFEFF4;
+  --accent: #2F44B8;
+  --accent-foreground: #FFFFFF;
+  --success: #1F7A4D;
+  --font-body: var(--font-inter-tight), system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), system-ui, sans-serif;
+  --radius-panel: 20px;
+
+  /* Colores de las tarjetas: también pintan la barra y la dona */
+  --series-1: #FF5426;
+  --series-2: #3D5BDB;
+  --series-3: #8C7FF0;
+  --series-4: #F49BB8;
+  --queda: #C2410C;
+}
+
+body {
+  background-color: var(--background);
+  background-image: radial-gradient(#DCDDE6 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  letter-spacing: -0.01em;
+}
